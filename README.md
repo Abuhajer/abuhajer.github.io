@@ -1,4 +1,4 @@
-# Ahmad Abuhajer — Personal project showcase
+# Ahmed Abuhajer — Personal project showcase
 
 Bilingual portfolio with 15 independently illustrated project interfaces (12 private concept previews and 3 public projects) and synthetic interactive samples. The SVG thumbnails are original, accurate-to-concept interface illustrations, not screenshots of private applications. Actual project links may require authorized owner access; original code remains private. The Android links refer only to existing private GitHub release pages. No live booking, payment, data collection, or authentication is performed in the previews.
 
