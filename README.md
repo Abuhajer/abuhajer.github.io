@@ -1,6 +1,6 @@
 # Ahmed Abuhajer — Personal project showcase
 
-Bilingual portfolio with 15 independently illustrated project interfaces (12 private concept previews and 3 public projects) and synthetic interactive samples. The SVG thumbnails are original, accurate-to-concept interface illustrations, not screenshots of private applications. Actual project links may require authorized owner access; original code remains private. The Android links refer only to existing private GitHub release pages. No live booking, payment, data collection, or authentication is performed in the previews.
+Bilingual portfolio with 15 project case pages, original product UI screenshots and clearly identified release or local previews. Private project links require authorized access. No live booking, payment, data collection, or authentication is performed in the screenshots.
 
 ## Design approach
 
@@ -11,11 +11,15 @@ The redesign draws on [Unslop](https://github.com/heydamir/unslop/blob/main/skil
 Run `python3 -m http.server 8080` from this directory.
 
 - `index.html` — project gallery with five category sections and filtering
-- `projects/` — 12 project concept pages
-- `assets/previews/` — independently created SVG interface illustrations
+- `projects/` — 15 project detail pages
+- `assets/previews/` — original product UI screenshot assets (WebP)
 - `assets/` — local CSS and interaction script
 
-No private code, data, uploaded photos, or secrets are included.
+No private source code, confidential records or secrets are included.
 
 ### Personal portfolio design
-The profile-first layout uses a lightweight engineering diagram to explain the developer's areas of expertise, a featured AI/automation project, five clearly marked project sections, and a concise expertise section. Motion is progressively enhanced with scroll reveals, transitions, and an interactive architecture/data/AI diagram. All content is visible without JavaScript, and reduced-motion settings suppress non-essential movement.
+The profile-first layout uses a lightweight engineering diagram to explain the developer's areas of expertise, five clearly marked project sections, and a concise expertise section. Motion is progressively enhanced with scroll reveals, transitions, and an interactive architecture/data/AI diagram. All content is visible without JavaScript, and reduced-motion settings suppress non-essential movement.
+
+### Product screenshots
+
+Each product card uses a captured image of the original project UI or release preview, not a generated lookalike. Mizaniyati and the rental guide were rendered with synthetic fixtures; Cinema SeatView and the civic/venue concepts are independent demonstrations. Elaani Plus uses its original release-results preview, not an Android device capture. PhishingProtection is the original Blade URL-analysis template rendered locally without a backend. The public repository contains screenshots only, not the private application sources or private records.

@@ -149,3 +149,56 @@ html[dir=rtl] .career h2,html[dir=rtl] .education h2{letter-spacing:0}
 @media(max-width:1000px){.career,.education{gap:32px}.career-row{grid-template-columns:104px 1fr;gap:12px}}
 @media(max-width:760px){.career,.education{grid-template-columns:1fr;gap:24px;padding:32px 0}.career-row{grid-template-columns:110px 1fr}.top nav .nav-about{display:none}}
 @media(max-width:480px){.career-row{grid-template-columns:1fr;gap:8px}.career-body h3{font-size:17px}}
+
+/* Product portfolio refinement — a confident engineering identity, actual product imagery. */
+:root{--paper:#f7f8f7;--ink:#132224;--muted:#526366;--accent:#0f766e;--line:#dbe3e1;--surface:#eaf0ee;--shadow:0 20px 48px #162e2b10}
+body{background:var(--paper);font-family:system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",Arial,sans-serif}
+.wrap{max-width:1320px}
+.top{background:#f7f8f7ee;backdrop-filter:blur(16px);border-color:var(--line)}
+.mark{border-radius:10px;background:#102c2e}.mark span{color:#61d6b5}
+.brandname{letter-spacing:-.025em}.top nav a:hover{color:var(--accent)}
+.top button{border-radius:8px;background:#fff}
+.hero{margin-top:28px;min-height:510px;background:#102c2e;padding:56px 48px;border-radius:24px;position:relative;overflow:hidden;color:#f5fbfa;gap:40px;isolation:isolate}
+.hero:before{content:"";position:absolute;inset:0;z-index:-1;background:radial-gradient(ellipse at 100% 0,#235552 0%,transparent 58%);pointer-events:none}
+.hero .role,.hero h1 em{color:#83e1c7}.hero .status{background:#83e1c7;box-shadow:0 0 0 5px #83e1c71c}
+.hero h1{font-size:clamp(39px,5vw,66px);letter-spacing:-.055em}.hero .hero-text{color:#d4e7e3;font-size:17px}
+.hero .hero-note{color:#a8c4bf}.hero .btn{border-radius:8px}.hero .btn.primary{background:#a0e7cf;color:#113331;border:#a0e7cf}.hero .btn.primary:hover{background:#c0f4e3}.hero .btn.outline{color:#d9f4ed;border-color:#517d76}.hero .btn.outline:hover{background:#265552}
+.hero-visual{border-radius:16px;background:#eaf3ef;box-shadow:0 22px 45px #061d2055;color:#23433c}
+.stackline{padding:22px 0;margin:0 0 32px;border-bottom:1px solid var(--line)}
+.gallery-head h2{font-size:clamp(32px,4vw,48px);line-height:1.15;letter-spacing:-.045em}
+.filters{gap:8px}.filters button{background:#fff;border:1px solid var(--line);border-radius:999px;padding:9px 15px}.filters button[aria-pressed=true]{background:#173b39;color:#fff;border-color:#173b39}
+.project-group{padding-top:28px;margin-bottom:54px}.group-heading{margin-bottom:22px}.group-heading .section-index{color:#0f766e}
+.project-group .project-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:24px}
+.work{background:#fff;border:1px solid #dce6e3;border-radius:16px;overflow:hidden;box-shadow:0 2px 8px #16342d05;transition:transform .24s cubic-bezier(.2,.8,.2,1),box-shadow .24s,border .24s;display:flex;flex-direction:column}
+.work:hover{transform:translateY(-4px);border-color:#a4c6bb;box-shadow:var(--shadow)}
+.work-image{border:0;border-radius:0;aspect-ratio:16/10;background:#e8eeed;overflow:hidden}
+.work-image img{object-fit:contain;object-position:center;transform:none}
+.work-image:hover img{transform:scale(1.018)}
+.image-label{font-size:10px;font-weight:650;border-radius:999px;background:#102a29e8;color:#fff;border:0;padding:5px 10px;box-shadow:0 1px 5px #081f2928;max-width:90%}
+.work-info{padding:20px 22px 5px;margin:0;display:block;flex:1}
+.work-info h2{font-size:24px;line-height:1.25;font-weight:720;letter-spacing:-.03em;margin:6px 0 7px;color:#142c2d}
+.work-info p{font-size:14px;line-height:1.55;margin:0 0 11px}
+.product-category{font-size:11px!important;color:#43726b!important;text-transform:uppercase;letter-spacing:.07em;font-weight:720}
+.project-stack{font-family:ui-monospace,Consolas,monospace;font-size:11px!important;font-weight:600;color:#587170!important;line-height:1.65}
+.work-actions{padding:13px 22px 18px;border:0;border-top:1px solid #e5ebea;margin-top:auto;gap:18px;display:flex}
+.work-actions a:first-child{color:#0a6e65;font-weight:750}
+.work-actions a:not(:first-child){color:#596f70;font-weight:550;font-size:12px}
+.career,.expertise,.education,.contact{border-color:#dbe3e1}
+.detail{max-width:1100px}.projecthero{padding:26px 0 20px}.projecthero h1{font-size:clamp(36px,6vw,66px);font-weight:720;color:#172d2f}.projecthero p{max-width:780px}
+.project-image{padding:12px;background:#e6efed;border-radius:18px;box-shadow:var(--shadow);border:1px solid #dce6e3}
+.project-image img{border-radius:10px;border:0}.project-image figcaption{padding-inline:8px;margin:10px 0 2px}
+.project-actions .btn{border-radius:8px}.case h2{font-size:26px}
+html[dir=rtl] .product-category{letter-spacing:0}
+@media(max-width:900px){.hero{padding:36px 28px;grid-template-columns:minmax(0,1fr);gap:30px;min-height:auto}.hero h1{font-size:clamp(38px,7vw,62px)}.hero-visual{max-width:570px}.project-group .project-grid{gap:18px}.work-info{padding:15px 16px 4px}.work-actions{padding:12px 16px}.work-info h2{font-size:21px}}
+@media(max-width:540px){.hero{margin-top:14px;padding:27px 20px;border-radius:16px;gap:23px}.hero h1{font-size:39px;line-height:1.13}.hero .role{font-size:12px}.hero .hero-text{font-size:15px}.hero .hero-note{font-size:11px}.project-group .project-grid{grid-template-columns:1fr;gap:18px}.work-info h2{font-size:22px}.gallery-head h2{font-size:31px}.filters button{font-size:12px;padding:7px 10px}.work-actions{gap:12px}.work-actions a:first-child{font-size:13px}.project-image{padding:7px;border-radius:12px}.stackline{margin-bottom:20px}}
+@media(prefers-reduced-motion:reduce){.work,.work-image img{transition:none!important}.work:hover{transform:none}}
+@media(max-width:540px){
+.hero-visual .diagram{height:215px}
+.hero-visual .diagram-top{padding:10px 12px}
+.hero-visual .diagram-node{min-height:44px;padding:6px 8px;gap:5px}
+.hero-visual .diagram-node strong{font-size:10px}.hero-visual .diagram-node small{font-size:9px;margin-top:2px}
+.hero-visual .node-top{top:12px}.hero-visual .node-left,.hero-visual .node-right{top:98px}.hero-visual .node-bottom{top:160px}
+.hero-visual .diagram-bottom{padding:10px 12px}.hero-visual .diagram-detail{font-size:11px;min-height:0;margin-top:8px}
+.hero-visual .diagram-options button{font-size:10px;padding:5px 8px}
+.hero h1{margin-bottom:16px}.hero .hero-text{margin-bottom:20px}.hero-note{margin-top:14px}
+}
