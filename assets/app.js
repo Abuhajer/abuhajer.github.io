@@ -21,6 +21,6 @@ document.querySelectorAll('[data-focus]').forEach(btn=>btn.addEventListener('cli
  document.querySelectorAll('[data-focus-panel]').forEach(panel=>panel.hidden=panel.dataset.focusPanel!==btn.dataset.focus);
  const diagram=document.querySelector('.diagram');
  if(diagram)diagram.dataset.active=btn.dataset.focus;
- const count=document.querySelector('.diagram-top span:last-child');
+ const count=document.querySelector('.diagram-top > span:last-child');
  if(count)count.textContent='0'+(Number(btn.dataset.focus)+1)+' / 03';
 }));
