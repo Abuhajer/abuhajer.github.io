@@ -1,6 +1,6 @@
 # Ahmad Ameen — Personal project showcase
 
-Bilingual portfolio with 12 independently illustrated project interface concepts and synthetic interactive samples. The SVG thumbnails are original, accurate-to-concept interface illustrations, not screenshots of private applications. Actual project links may require authorized owner access; original code remains private. The Android links refer only to existing private GitHub release pages. No live booking, payment, data collection, or authentication is performed in the previews.
+Bilingual portfolio with 15 independently illustrated project interfaces (12 private concept previews and 3 public projects) and synthetic interactive samples. The SVG thumbnails are original, accurate-to-concept interface illustrations, not screenshots of private applications. Actual project links may require authorized owner access; original code remains private. The Android links refer only to existing private GitHub release pages. No live booking, payment, data collection, or authentication is performed in the previews.
 
 ## Design approach
 
@@ -10,7 +10,7 @@ The redesign draws on [Unslop](https://github.com/heydamir/unslop/blob/main/skil
 
 Run `python3 -m http.server 8080` from this directory.
 
-- `index.html` — project gallery with category filtering
+- `index.html` — project gallery with five category sections and filtering
 - `projects/` — 12 project concept pages
 - `assets/previews/` — independently created SVG interface illustrations
 - `assets/` — local CSS and interaction script
