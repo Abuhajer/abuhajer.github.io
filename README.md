@@ -1,17 +1,18 @@
 # Ahmad Ameen — Personal project showcase
 
-Public, bilingual portfolio and independent concept previews. Each preview uses illustrative fictional data only; the original project applications, repositories and deployments remain private. No backend, authentication, live reservations, transactions, uploaded photos, or private services are connected.
+Bilingual portfolio with 12 independently illustrated project interface concepts and synthetic interactive samples. The SVG thumbnails are original, accurate-to-concept interface illustrations, not screenshots of private applications. Actual project links may require authorized owner access; original code remains private. The Android links refer only to existing private GitHub release pages. No live booking, payment, data collection, or authentication is performed in the previews.
+
+## Design approach
+
+The redesign draws on [Unslop](https://github.com/heydamir/unslop/blob/main/skills/unslop/SKILL.md) by Damir Sokolovsky (@heydamir), CC BY 4.0. The approach uses restrained interface chrome, deliberate spacing, a single green accent, product-specific visual detail, and legible Arabic/English layouts.
 
 ## Local preview
 
-```sh
-python3 -m http.server 8080
-```
+Run `python3 -m http.server 8080` from this directory.
 
-## Structure
+- `index.html` — project gallery with category filtering
+- `projects/` — 12 project concept pages
+- `assets/previews/` — independently created SVG interface illustrations
+- `assets/` — local CSS and interaction script
 
-- `index.html` — project directory and selected public repositories
-- `projects/` — thirteen individual concept previews
-- `assets/` — local styling and small interactive scripts
-
-Published directly from the `main` branch on GitHub Pages. All preview code is independently authored for this showcase; no original private project source is included.
+No private code, data, uploaded photos, or secrets are included.
